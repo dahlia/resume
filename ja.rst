@@ -182,6 +182,26 @@ __ http://www.sunrint.hs.kr/
 自由・オープンソースソフトウェア
 --------------------------------
 
+2026-- Oseo_
+   JavaScriptとTypeScriptをネイティブコードに変換するAOTコンパイラ。
+   TypeScriptの型注釈やJSDocコメントを最適化のヒントに利用。
+
+   TypeScriptで作成。
+
+2026-- DrFed_
+   ActivityPub_\ 実装の開発・デバッグ用ウェブツール。
+   4人の共同メンテナーの一人。
+
+   `NLnetのNGI0 Commons Fundから開発助成
+   <https://nlnet.nl/project/DrFed/>`__\ （2026–2027年）を受けた。
+
+2026-- Gukhanmun_
+   韓国語の\ `漢字混じり文`_\ をハングル専用文に変換するCLIとRust API。
+   JavaScript/TypeScriptおよびPythonのバインディングを提供。
+
+   `FOSS for All Microgrants 2026の助成対象に選定
+   <https://fossforall.org/docs/microgrants/2026/#gukhanmun>`__。
+
 2025-- Optique_
    型安全なコンビネータ方式のCLIパーサー。小さく再利用可能なパーサーを
    組み合わせて複雑なコマンドラインインターフェースを構成し、
@@ -249,6 +269,10 @@ __ http://www.sunrint.hs.kr/
 その他のオープンソース活動は、私の\ GitHub_\ 及び\ Bitbucket_\ の
 ページでご覧いただけます。
 
+.. _Oseo: https://oseo.dev/
+.. _DrFed: https://drfed.org/
+.. _Gukhanmun: https://gukhanmun.org/
+.. _漢字混じり文: https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%B3%E3%82%B0%E3%83%AB%E5%B0%82%E7%94%A8%E6%96%87%E3%81%A8%E6%BC%A2%E5%AD%97%E3%83%8F%E3%83%B3%E3%82%B0%E3%83%AB%E6%B7%B7%E3%81%98%E3%82%8A%E6%96%87
 .. _Optique: https://optique.dev/
 .. _LogTape: https://logtape.org/
 .. _Dojang: https://dojang.dev/

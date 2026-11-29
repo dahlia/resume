@@ -187,6 +187,28 @@ __ http://www.sunrint.hs.kr/
 F/OSS
 -----
 
+2026-- Oseo_
+   Ahead-of-time (AOT) compiler that turns JavaScript and TypeScript into native
+   code.  Uses TypeScript type annotations and JSDoc comments as optimization
+   hints.
+
+   Written in TypeScript.
+
+2026-- DrFed_
+   Web-based tool for developing and debugging ActivityPub_ implementations.
+   One of four co-maintainers.
+
+   Received a `grant from NLnet's NGI0 Commons Fund
+   <https://nlnet.nl/project/DrFed/>`__ (2026–2027).
+
+2026-- Gukhanmun_
+   CLI and Rust API for converting `mixed-script Korean text
+   <https://en.wikipedia.org/wiki/Korean_mixed_script>`__ to hangul-only text.
+   Provides JavaScript/TypeScript and Python bindings.
+
+   `Selected for FOSS for All Microgrants 2026
+   <https://fossforall.org/docs/microgrants/2026/#gukhanmun>`__.
+
 2025-- Optique_
    Type-safe combinatorial CLI parser which composes complex command-line
    interfaces from small reusable parsers with full type inference.
@@ -253,6 +275,9 @@ F/OSS
 The above list contains only my representative projects.
 My more open source activities can be found in my GitHub_ and Bitbucket_.
 
+.. _Oseo: https://oseo.dev/
+.. _DrFed: https://drfed.org/
+.. _Gukhanmun: https://gukhanmun.org/
 .. _Optique: https://optique.dev/
 .. _LogTape: https://logtape.org/
 .. _Dojang: https://dojang.dev/

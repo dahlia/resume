@@ -178,6 +178,27 @@
 自由·오픈 소스 소프트웨어
 -------------------------
 
+2026-- Oseo_
+   JavaScript와 TypeScript를 네이티브 코드로 變換하는 AOT 컴파일러.
+   TypeScript 타입 註釋과 JSDoc 註釋을 最適化에 活用.
+
+   TypeScript로 作成.
+
+2026-- DrFed_
+   ActivityPub_ 具顯의 開發 및 디버깅을 爲한 웹 道具.
+
+   共同 메인테이너 4名 中 한 사람.
+
+   `NLnet의 NGI0 Commons Fund로부터 開發 資金 支援
+   <https://nlnet.nl/project/DrFed/>`__\ (2026–2027)을 받음.
+
+2026-- Gukhanmun_
+   國漢文混用體 텍스트를 한글 專用으로 變換하는 CLI 및 Rust API.
+   JavaScript/TypeScript와 Python 바인딩 提供.
+
+   `FOSS for All Microgrants 2026 受惠 프로젝트로 選定
+   <https://fossforall.org/docs/microgrants/2026/#gukhanmun>`__.
+
 2025-- Optique_
    타입 安全한 콤비네이터 方式 CLI 파서.  작고 再使用 可能한 파서들을
    組合하여 複雜한 命令行 인터페이스를 構成하며, 完全한 타입 推論을 支援.
@@ -243,6 +264,9 @@
 모든 오픈 소스 活動은 제 GitHub_ 및 Bitbucket_ 페이지에서
 볼 수 있습니다.
 
+.. _Oseo: https://oseo.dev/
+.. _DrFed: https://drfed.org/
+.. _Gukhanmun: https://gukhanmun.org/
 .. _Optique: https://optique.dev/
 .. _LogTape: https://logtape.org/
 .. _Dojang: https://dojang.dev/
