@@ -259,6 +259,11 @@ __ http://www.sunrint.hs.kr/
 発表
 ----
 
+- `Oseo：SBCLスタイルのJavaScript/TypeScript AOTコンパイラ
+  <https://hongminhee.codefloe.page/oseo-foss-for-all-conference-2026/>`__\ （韓国語）、
+  FOSS for All カンファレンス 2026
+- `Oseo：SBCLスタイルのJavaScript/TypeScript AOTコンパイラ
+  <https://hongminhee.codefloe.page/oseo-jsconf-jp-2026/>`__\ 、JSConf JP 2026
 - `I just wanted ruby annotations: writing in dead scripts on the living
   fediverse
   <https://fediverse-ruby-coscup-2026.hongminhee.codefloe.page/>`_\ （英語）、
@@ -266,12 +271,12 @@ __ http://www.sunrint.hs.kr/
 - `Fedify: Building ActivityPub servers without the pain
   <https://hongminhee.codeberg.page/fedify-fosdem-2026/>`_\ （英語）、
   FOSDEM 2026
-- `Optique: TypeScriptの型推論でCLIの検証を置き換える
-  <https://hongminhee.codeberg.page/optique-liftio-2025/>`_\ （韓国語）、
-  liftIO 2025
 - `Nobody's job, everybody's problem: F/OSS in the age of AI
   <https://hongminhee.codeberg.page/foss-kaist-cs350/>`_\ （英語）、
   KAIST CS350 ソフトウェア工学概論
+- `Optique: TypeScriptの型推論でCLIの検証を置き換える
+  <https://hongminhee.codeberg.page/optique-liftio-2025/>`_\ （韓国語）、
+  liftIO 2025
 - `Embracing yak shaving`__\ （英語）、
   FOSS for All カンファレンス 2025（基調講演）
 - `Python and Diaspora: How other languages have influenced Python for 25+

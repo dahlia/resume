@@ -21,6 +21,17 @@ mainfont_en = Noto Serif CJK KR
 mainfont_ko = Noto Serif CJK KR
 mainfont_ja = Noto Serif CJK JP
 
+# XeTeX can select Fedora's variable Noto Serif CJK faces even when the
+# static faces are installed. Hide the variable faces for PDF builds.
+fedora_static_serif = /usr/share/fonts/google-noto-serif-cjk-fonts/NotoSerifCJK-Regular.ttc
+fedora_variable_serif = /usr/share/fonts/google-noto-serif-cjk-vf-fonts/NotoSerifCJK-VF.ttc
+ifeq ($(origin FONTCONFIG_FILE),undefined)
+ifneq ($(and $(wildcard $(fedora_static_serif)),$(wildcard $(fedora_variable_serif))),)
+pdf_fontconfig = xetex-fonts.conf
+pdf_env = FONTCONFIG_FILE="$(abspath $(pdf_fontconfig))"
+endif
+endif
+
 rst_en = rst+smart
 rst_ko = rst+smart
 rst_ja = rst+smart+east_asian_line_breaks
@@ -68,8 +79,8 @@ $(foreach lang,$(languages),public/$(lang)/index.html): public/%/index.html: pub
 		's|</head>|<link rel="alternate" href="resume.pdf" hreftype="application/pdf" hreflang="$(shell basename $(shell dirname "$<"))"/></head>|' \
 		$@
 
-$(foreach lang,$(languages),public/$(lang)/resume.pdf): public/%/resume.pdf: public/%/resume.txt
-	$(PANDOC) \
+$(foreach lang,$(languages),public/$(lang)/resume.pdf): public/%/resume.pdf: public/%/resume.txt $(pdf_fontconfig)
+	$(pdf_env) $(PANDOC) \
 		--shift-heading-level-by=1 \
 		-f $(rst_$*) \
 		--pdf-engine=xelatex \
