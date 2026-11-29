@@ -58,8 +58,8 @@ Work Experience
 ---------------
 
 2024-- Fedify_
-   Founded and maintained Fedify_, an open source ActivityPub_ server framework
-   in TypeScript.
+   Created Fedify_, an open source ActivityPub_ server framework in TypeScript.
+   Worked full-time on its development and maintenance with external funding.
 
    Used technologies: TypeScript, Node.js, Deno_, Bun_, Cloudflare Workers, and
    ActivityPub.
@@ -204,6 +204,11 @@ F/OSS
    ActivityPub_ implementation and federated server framework.  Supports
    various JavaScript runtime environments including Node.js, Deno_, Bun_, and
    Cloudflare Workers.
+
+   Received `development funding from Ghost
+   <https://writings.hongminhee.org/2024/07/ghost-funds-fedify/>`__
+   (2024–2025) and a `€192,000 investment from the Sovereign Tech Fund
+   <https://www.sovereign.tech/tech/fedify>`__ (2025–2026).
 
    Written in TypeScript.
 

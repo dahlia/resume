@@ -59,8 +59,8 @@
 ---------
 
 2024-- Fedify_
-   TypeScript로 作成된 오픈 소스 ActivityPub_ 서버 프레임워크인 Fedify_ 開發
-   및 維持.
+   TypeScript로 作成된 오픈 소스 ActivityPub_ 서버 프레임워크인 Fedify_\ 를
+   만듦.  外部 資金 支援을 받아 專業으로 開發 및 維持 補修.
 
    使用한 技術: TypeScript, Node.js, Deno_, Bun_, Cloudflare Workers,
    ActivityPub.
@@ -193,6 +193,11 @@
 2024-- Fedify_
    ActivityPub_ 具顯 및 聯合型 서버 프레임워크.  Node.js, Deno_, Bun_,
    Cloudflare Workers 等 多樣한 JavaScript 런타임 支援.
+
+   `Ghost의 開發 資金 支援
+   <https://writings.hongminhee.org/2024/07/ghost-funds-fedify/index.ko-kore.html>`__\ (2024–2025)과
+   `Sovereign Tech Fund의 192,000유로 投資
+   <https://www.sovereign.tech/tech/fedify>`__\ (2025–2026)를 받음.
 
    TypeScript로 作成.
 

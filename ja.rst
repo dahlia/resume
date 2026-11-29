@@ -60,8 +60,9 @@ URL
 --------
 
 2024-- Fedify_
-   TypeScriptで書かれたオープンソースの
-   ActivityPub_\ サーバーフレームワーク\ Fedify_\ を創設し、開発・保守。
+   オープンソースの ActivityPub_\ サーバーフレームワーク\ Fedify_\ を立ち上げた。
+
+   外部から資金提供を受け、専業で開発・保守を担当。
 
    使用技術: TypeScript、Node.js、\ Deno_、\ Bun_、Cloudflare Workers、
    ActivityPub。
@@ -198,6 +199,11 @@ __ http://www.sunrint.hs.kr/
    ActivityPub_\ の実装及び連合型サーバーフレームワーク。Node.js、
    Deno_、\ Bun_、Cloudflare Workersなど様々なJavaScriptランタイムを
    サポート。
+
+   `Ghostの開発資金支援
+   <https://writings.hongminhee.org/2024/07/ghost-funds-fedify/>`__\ （2024–2025年）と、
+   `Sovereign Tech Fundの192,000ユーロの投資
+   <https://www.sovereign.tech/tech/fedify>`__\ （2025–2026年）を受けた。
 
    TypeScriptで作成。
 
