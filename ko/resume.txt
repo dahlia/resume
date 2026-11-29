@@ -59,8 +59,8 @@
 ---------
 
 2024-- Fedify_
-   TypeScript로 작성된 오픈 소스 ActivityPub_ 서버 프레임워크인 Fedify_ 개발
-   및 유지.
+   TypeScript로 작성된 오픈 소스 ActivityPub_ 서버 프레임워크인 Fedify_\ 를
+   만듦.  외부 자금 지원을 받아 전업으로 개발 및 유지 보수.
 
    사용한 기술: TypeScript, Node.js, Deno_, Bun_, Cloudflare Workers,
    ActivityPub.
@@ -178,6 +178,27 @@
 자유·오픈 소스 소프트웨어
 -------------------------
 
+2026-- Oseo_
+   JavaScript와 TypeScript를 네이티브 코드로 변환하는 AOT 컴파일러.
+   TypeScript 타입 주석과 JSDoc 주석을 최적화에 활용.
+
+   TypeScript로 작성.
+
+2026-- DrFed_
+   ActivityPub_ 구현의 개발 및 디버깅을 위한 웹 도구.
+
+   공동 메인테이너 4명 중 한 사람.
+
+   `NLnet의 NGI0 Commons Fund로부터 개발 자금 지원
+   <https://nlnet.nl/project/DrFed/>`__\ (2026–2027)을 받음.
+
+2026-- Gukhanmun_
+   국한문혼용체 텍스트를 한글 전용으로 변환하는 CLI 및 Rust API.
+   JavaScript/TypeScript와 Python 바인딩 제공.
+
+   `FOSS for All Microgrants 2026 수혜 프로젝트로 선정
+   <https://fossforall.org/docs/microgrants/2026/#gukhanmun>`__.
+
 2025-- Optique_
    타입 안전한 콤비네이터 방식 CLI 파서.  작고 재사용 가능한 파서들을
    조합하여 복잡한 명령행 인터페이스를 구성하며, 완전한 타입 추론을 지원.
@@ -193,6 +214,11 @@
 2024-- Fedify_
    ActivityPub_ 구현 및 연합형 서버 프레임워크.  Node.js, Deno_, Bun_,
    Cloudflare Workers 등 다양한 JavaScript 런타임 지원.
+
+   `Ghost의 개발 자금 지원
+   <https://writings.hongminhee.org/2024/07/ghost-funds-fedify/index.ko-kore.html>`__\ (2024–2025)과
+   `Sovereign Tech Fund의 192,000유로 투자
+   <https://www.sovereign.tech/tech/fedify>`__\ (2025–2026)를 받음.
 
    TypeScript로 작성.
 
@@ -238,6 +264,9 @@
 모든 오픈 소스 활동은 제 GitHub_ 및 Bitbucket_ 페이지에서
 볼 수 있습니다.
 
+.. _Oseo: https://oseo.dev/
+.. _DrFed: https://drfed.org/
+.. _Gukhanmun: https://gukhanmun.org/
 .. _Optique: https://optique.dev/
 .. _LogTape: https://logtape.org/
 .. _Dojang: https://dojang.dev/
@@ -254,17 +283,23 @@
 발표
 ----
 
+- `Oseo: SBCL 스타일의 JavaScript/TypeScript AOT 컴파일러
+  <https://hongminhee.codefloe.page/oseo-foss-for-all-conference-2026/>`__,
+  FOSS for All 컨퍼런스 2026
+- `Oseo: SBCL 스타일의 JavaScript/TypeScript AOT 컴파일러
+  <https://hongminhee.codefloe.page/oseo-jsconf-jp-2026/>`__ (일본어),
+  JSConf JP 2026
 - `I just wanted ruby annotations: writing in dead scripts on the living
   fediverse <https://fediverse-ruby-coscup-2026.hongminhee.codefloe.page/>`_
   (영어), COSCUP 2026
 - `Fedify: Building ActivityPub servers without the pain
   <https://hongminhee.codeberg.page/fedify-fosdem-2026/>`_ (영어),
   FOSDEM 2026
-- `Optique: TypeScript의 타입 추론으로 CLI 유효성 검사를 대체하기
-  <https://hongminhee.codeberg.page/optique-liftio-2025/>`_, liftIO 2025
 - `Nobody's job, everybody's problem: F/OSS in the age of AI
   <https://hongminhee.codeberg.page/foss-kaist-cs350/>`_ (영어),
   KAIST CS350 소프트웨어 공학 개론
+- `Optique: TypeScript의 타입 추론으로 CLI 유효성 검사를 대체하기
+  <https://hongminhee.codeberg.page/optique-liftio-2025/>`_, liftIO 2025
 - `야크 셰이빙: 새로운 오픈 소스의 원동력`__,
   FOSS for All 컨퍼런스 2025 (기조 연설)
 - `파이썬과 다이아스포라: 25여 연간의 다른 언어들이

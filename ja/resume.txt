@@ -60,8 +60,9 @@ URL
 --------
 
 2024-- Fedify_
-   TypeScriptで書かれたオープンソースの
-   ActivityPub_\ サーバーフレームワーク\ Fedify_\ を創設し、開発・保守。
+   オープンソースの ActivityPub_\ サーバーフレームワーク\ Fedify_\ を立ち上げた。
+
+   外部から資金提供を受け、専業で開発・保守を担当。
 
    使用技術: TypeScript、Node.js、\ Deno_、\ Bun_、Cloudflare Workers、
    ActivityPub。
@@ -181,6 +182,26 @@ __ http://www.sunrint.hs.kr/
 自由・オープンソースソフトウェア
 --------------------------------
 
+2026-- Oseo_
+   JavaScriptとTypeScriptをネイティブコードに変換するAOTコンパイラ。
+   TypeScriptの型注釈やJSDocコメントを最適化のヒントに利用。
+
+   TypeScriptで作成。
+
+2026-- DrFed_
+   ActivityPub_\ 実装の開発・デバッグ用ウェブツール。
+   4人の共同メンテナーの一人。
+
+   `NLnetのNGI0 Commons Fundから開発助成
+   <https://nlnet.nl/project/DrFed/>`__\ （2026–2027年）を受けた。
+
+2026-- Gukhanmun_
+   韓国語の\ `漢字混じり文`_\ をハングル専用文に変換するCLIとRust API。
+   JavaScript/TypeScriptおよびPythonのバインディングを提供。
+
+   `FOSS for All Microgrants 2026の助成対象に選定
+   <https://fossforall.org/docs/microgrants/2026/#gukhanmun>`__。
+
 2025-- Optique_
    型安全なコンビネータ方式のCLIパーサー。小さく再利用可能なパーサーを
    組み合わせて複雑なコマンドラインインターフェースを構成し、
@@ -198,6 +219,11 @@ __ http://www.sunrint.hs.kr/
    ActivityPub_\ の実装及び連合型サーバーフレームワーク。Node.js、
    Deno_、\ Bun_、Cloudflare Workersなど様々なJavaScriptランタイムを
    サポート。
+
+   `Ghostの開発資金支援
+   <https://writings.hongminhee.org/2024/07/ghost-funds-fedify/>`__\ （2024–2025年）と、
+   `Sovereign Tech Fundの192,000ユーロの投資
+   <https://www.sovereign.tech/tech/fedify>`__\ （2025–2026年）を受けた。
 
    TypeScriptで作成。
 
@@ -243,6 +269,10 @@ __ http://www.sunrint.hs.kr/
 その他のオープンソース活動は、私の\ GitHub_\ 及び\ Bitbucket_\ の
 ページでご覧いただけます。
 
+.. _Oseo: https://oseo.dev/
+.. _DrFed: https://drfed.org/
+.. _Gukhanmun: https://gukhanmun.org/
+.. _漢字混じり文: https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%B3%E3%82%B0%E3%83%AB%E5%B0%82%E7%94%A8%E6%96%87%E3%81%A8%E6%BC%A2%E5%AD%97%E3%83%8F%E3%83%B3%E3%82%B0%E3%83%AB%E6%B7%B7%E3%81%98%E3%82%8A%E6%96%87
 .. _Optique: https://optique.dev/
 .. _LogTape: https://logtape.org/
 .. _Dojang: https://dojang.dev/
@@ -259,6 +289,11 @@ __ http://www.sunrint.hs.kr/
 発表
 ----
 
+- `Oseo：SBCLスタイルのJavaScript/TypeScript AOTコンパイラ
+  <https://hongminhee.codefloe.page/oseo-foss-for-all-conference-2026/>`__\ （韓国語）、
+  FOSS for All カンファレンス 2026
+- `Oseo：SBCLスタイルのJavaScript/TypeScript AOTコンパイラ
+  <https://hongminhee.codefloe.page/oseo-jsconf-jp-2026/>`__\ 、JSConf JP 2026
 - `I just wanted ruby annotations: writing in dead scripts on the living
   fediverse
   <https://fediverse-ruby-coscup-2026.hongminhee.codefloe.page/>`_\ （英語）、
@@ -266,12 +301,12 @@ __ http://www.sunrint.hs.kr/
 - `Fedify: Building ActivityPub servers without the pain
   <https://hongminhee.codeberg.page/fedify-fosdem-2026/>`_\ （英語）、
   FOSDEM 2026
-- `Optique: TypeScriptの型推論でCLIの検証を置き換える
-  <https://hongminhee.codeberg.page/optique-liftio-2025/>`_\ （韓国語）、
-  liftIO 2025
 - `Nobody's job, everybody's problem: F/OSS in the age of AI
   <https://hongminhee.codeberg.page/foss-kaist-cs350/>`_\ （英語）、
   KAIST CS350 ソフトウェア工学概論
+- `Optique: TypeScriptの型推論でCLIの検証を置き換える
+  <https://hongminhee.codeberg.page/optique-liftio-2025/>`_\ （韓国語）、
+  liftIO 2025
 - `Embracing yak shaving`__\ （英語）、
   FOSS for All カンファレンス 2025（基調講演）
 - `Python and Diaspora: How other languages have influenced Python for 25+

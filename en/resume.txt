@@ -58,8 +58,8 @@ Work Experience
 ---------------
 
 2024-- Fedify_
-   Founded and maintained Fedify_, an open source ActivityPub_ server framework
-   in TypeScript.
+   Created Fedify_, an open source ActivityPub_ server framework in TypeScript.
+   Worked full-time on its development and maintenance with external funding.
 
    Used technologies: TypeScript, Node.js, Deno_, Bun_, Cloudflare Workers, and
    ActivityPub.
@@ -187,6 +187,28 @@ __ http://www.sunrint.hs.kr/
 F/OSS
 -----
 
+2026-- Oseo_
+   Ahead-of-time (AOT) compiler that turns JavaScript and TypeScript into native
+   code.  Uses TypeScript type annotations and JSDoc comments as optimization
+   hints.
+
+   Written in TypeScript.
+
+2026-- DrFed_
+   Web-based tool for developing and debugging ActivityPub_ implementations.
+   One of four co-maintainers.
+
+   Received a `grant from NLnet's NGI0 Commons Fund
+   <https://nlnet.nl/project/DrFed/>`__ (2026–2027).
+
+2026-- Gukhanmun_
+   CLI and Rust API for converting `mixed-script Korean text
+   <https://en.wikipedia.org/wiki/Korean_mixed_script>`__ to hangul-only text.
+   Provides JavaScript/TypeScript and Python bindings.
+
+   `Selected for FOSS for All Microgrants 2026
+   <https://fossforall.org/docs/microgrants/2026/#gukhanmun>`__.
+
 2025-- Optique_
    Type-safe combinatorial CLI parser which composes complex command-line
    interfaces from small reusable parsers with full type inference.
@@ -204,6 +226,11 @@ F/OSS
    ActivityPub_ implementation and federated server framework.  Supports
    various JavaScript runtime environments including Node.js, Deno_, Bun_, and
    Cloudflare Workers.
+
+   Received `development funding from Ghost
+   <https://writings.hongminhee.org/2024/07/ghost-funds-fedify/>`__
+   (2024–2025) and a `€192,000 investment from the Sovereign Tech Fund
+   <https://www.sovereign.tech/tech/fedify>`__ (2025–2026).
 
    Written in TypeScript.
 
@@ -248,6 +275,9 @@ F/OSS
 The above list contains only my representative projects.
 My more open source activities can be found in my GitHub_ and Bitbucket_.
 
+.. _Oseo: https://oseo.dev/
+.. _DrFed: https://drfed.org/
+.. _Gukhanmun: https://gukhanmun.org/
 .. _Optique: https://optique.dev/
 .. _LogTape: https://logtape.org/
 .. _Dojang: https://dojang.dev/
@@ -264,17 +294,23 @@ My more open source activities can be found in my GitHub_ and Bitbucket_.
 Talks
 -----
 
+- `Oseo: An SBCL-Style JavaScript/TypeScript AOT Compiler
+  <https://hongminhee.codefloe.page/oseo-foss-for-all-conference-2026/>`__
+  (Korean) at FOSS for All Conference 2026
+- `Oseo: An SBCL-Style Ahead-of-Time Compiler for JavaScript and TypeScript
+  <https://hongminhee.codefloe.page/oseo-jsconf-jp-2026/>`__
+  (Japanese) at JSConf JP 2026
 - `I just wanted ruby annotations: writing in dead scripts on the living
   fediverse <https://fediverse-ruby-coscup-2026.hongminhee.codefloe.page/>`_
   at COSCUP 2026
 - `Fedify: Building ActivityPub servers without the pain
   <https://hongminhee.codeberg.page/fedify-fosdem-2026/>`_ at FOSDEM 2026
-- `Optique: Replacing CLI validation with TypeScript's type inference
-  <https://hongminhee.codeberg.page/optique-liftio-2025/>`_ (Korean)
-  at liftIO 2025
 - `Nobody's job, everybody's problem: F/OSS in the age of AI
   <https://hongminhee.codeberg.page/foss-kaist-cs350/>`_
   at KAIST CS350 Introduction to Software Engineering
+- `Optique: Replacing CLI validation with TypeScript's type inference
+  <https://hongminhee.codeberg.page/optique-liftio-2025/>`_ (Korean)
+  at liftIO 2025
 - `Embracing yak shaving`__ at FOSS for All Conference 2025 (keynote)
 - `Python and Diaspora: How other languages have influenced Python for 25+ years
   <http://bit.ly/pyconkr2017-hong-en>`_ at PyCon Korea 2017 (keynote)
